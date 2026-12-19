@@ -1,0 +1,20 @@
+name: Feature request
+description: 単一所有者の前提に沿った改善提案
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 課題
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 提案
+    validations:
+      required: true
+  - type: textarea
+    id: privacy
+    attributes:
+      label: 位置情報・共有・外部取得への影響
