@@ -1,13 +1,15 @@
 # T.R.A.S.Y.I
 
-Train Tracking and Transit System for You — 列車の「いま」を、ひとつの場所から。
+[English](README.md) | [日本語](README.ja.md)
 
-Trasyi は、乗車状態・GPS・到着推定を扱う個人向けの交通ハブです。Android クライアント、Web ダッシュボード、共有用ビューを、ひとつのハブでつなぎます。
+Train Tracking and Transit System for You — the "now" of your train, from one place.
 
-## リポジトリ
+Trasyi is a personal transit hub that handles riding state, GPS, and arrival estimation. It connects an Android client, a web dashboard, and a share view through a single hub.
 
-- [trasyi](https://github.com/trasyi/trasyi) — ハブ、Web、Android、共有コントラクトを含む本体
+## Repositories
 
-## 注意
+- [trasyi](https://github.com/trasyi/trasyi) — The main repository, including the hub, web, Android, and shared contracts
 
-Trasyi は非公式の個人向けツールであり、鉄道事業者とは関係ありません。位置情報は本人の同意のもとでのみ扱い、共有リンクやトークンは秘密として管理してください。
+## Notes
+
+Trasyi is an unofficial personal tool and is not affiliated with any railway operator. Location information is handled only with the person's own consent, and share links and tokens must be managed as secrets.

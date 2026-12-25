@@ -1,15 +1,17 @@
 # Contributing
 
-Trasyi は単一所有者を前提とした個人向けツールです。貢献は歓迎しますが、多人数向けの公開サービス化を前提とした変更は対象外です。
+[English](CONTRIBUTING.md) | [日本語](CONTRIBUTING.ja.md)
 
-## 約束
+Trasyi is a personal tool that assumes a single owner. Contributions are welcome, but changes premised on turning it into a public service for many people are out of scope.
 
-- 秘密情報、トークン、実在の位置履歴、個人の接続先をコード・テスト・Issue・コミットメッセージに含めないでください。
-- 位置共有、外部取得、ネットワーク公開は明示的な opt-in を維持し、既定では無効にしてください。
-- 生の座標は所有者だけが扱える境界を守ってください。
-- コメント見出しは絵文字付き1行形式にそろえ、コメント本文は基本的に日本語で書いてください。
-- コミットは英語の Conventional Commits 形式とし、GPG 署名を付けてください。
+## Rules
 
-## 検証
+- Do not include secrets, tokens, real location history, or personal endpoints in code, tests, issues, or commit messages.
+- Keep location sharing, external fetching, and network exposure as explicit opt-in, disabled by default.
+- Preserve the boundary that raw coordinates are accessible only to the owner.
+- Keep comment headings in the one-line emoji format, and write comment text basically in Japanese.
+- Write commits in English Conventional Commits format with a GPG signature.
 
-変更内容に応じて、対象リポジトリの検証手順を実行し、結果を Pull Request に書いてください。
+## Verification
+
+Run the verification steps of the target repository as appropriate for your change, and write the results in the pull request.
