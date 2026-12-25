@@ -1,35 +1,48 @@
-name: Bug report
-description: 動作がドキュメントどおりでない場合の報告
+name: Bug report / バグ報告
+description: Report behavior that does not match the documentation / 動作がドキュメントどおりでない場合に報告する（1イシュー1話題。小さい話題ごとに分けてください）
 labels: [bug]
 body:
   - type: markdown
     attributes:
       value: |
-        実在の位置履歴、トークン、パスワード、共有リンク、個人のハブ URL は含めないでください。
+        One issue per small topic. Split larger problems into separate issues.
+        イシューは小さい話題ごとに一つ作成してください。大きな問題は分けてください。
+        Never include real location traces, tokens, passwords, share links, or
+        personal hub URLs; redact them and describe shapes, not values.
+        実在の位置履歴、トークン、パスワード、共有リンク、個人のハブURLは
+        含めず、伏せてください。値ではなく形を説明してください。
   - type: dropdown
     id: component
     attributes:
-      label: 対象
+      label: Component / 対象
       options: [hub, web, Android, contracts, docs, other]
     validations:
       required: true
   - type: textarea
     id: happened
     attributes:
-      label: 起きたこと
+      label: Symptom / 症状
+      description: What happened? / 何が起きたか
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 再現手順
     validations:
       required: true
   - type: textarea
     id: expected
     attributes:
-      label: 期待したこと
+      label: Expected behavior / 期待する動作
     validations:
       required: true
   - type: input
     id: version
     attributes:
-      label: バージョンまたはコミット
+      label: Version or commit / バージョンまたはコミット
   - type: textarea
     id: logs
     attributes:
-      label: ログ（伏せ字済み）
+      label: Logs (redacted) / ログ（伏せ字済み）
+      description: Redacted excerpts only / 伏せ字済みの抜粋のみ

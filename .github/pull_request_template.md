@@ -1,17 +1,29 @@
-## 変更内容
+## Summary / 概要
 
-## 理由
-
-## 検証
-
-- [ ] 対象リポジトリの検証手順を実行した
-- [ ] 秘密情報・個人の接続先・実在の位置情報を追加していない
-- [ ] 共有・外部取得・追跡の opt-in と安全な既定値を維持した
-- [ ] 必要なドキュメントを更新した
+<!-- What this PR changes and why. / 何を変更したか、なぜ変更したか -->
 
 ## Related issue / 関連イシュー
 
 Closes #
 
+<!-- One issue per small topic; keep this PR to that topic.
+     イシューは小さい話題ごとに一つ。このPRもその話題に絞ってください。 -->
+
+## Changes / 変更点
+
+-
+
+## Verification / 検証
+
+<!-- Tests and checks run, and their results. / 実行したテスト・確認と結果 -->
+
+## Checklist
+
+- [ ] Tests/checks pass, and results are written above
 - [ ] Progress, decisions, verification results, and remaining work are
       recorded as memo comments on the issue
+- [ ] Documentation updated (README / CHANGELOG) if needed
+- [ ] No secrets or personal information included
+- [ ] Ran the verification steps of the target repository
+- [ ] No secrets, personal endpoints, or real location data added
+- [ ] Safe defaults preserved (sharing / external fetching / tracking stay opt-in)

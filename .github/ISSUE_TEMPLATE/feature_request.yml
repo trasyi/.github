@@ -1,20 +1,27 @@
-name: Feature request
-description: 単一所有者の前提に沿った改善提案
+name: Feature request / 機能要望
+description: Suggest an improvement that fits the single-owner premise / 単一所有者の前提に沿った改善を提案する（1イシュー1話題。小さい話題ごとに分けてください）
 labels: [enhancement]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        One issue per small topic. Split larger proposals into separate issues.
+        イシューは小さい話題ごとに一つ作成してください。大きな提案は分けてください。
   - type: textarea
     id: problem
     attributes:
-      label: 課題
+      label: Problem / 課題
+      description: What are you trying to do, and what gets in the way? / 何をしたいか、何が妨げになっているか
     validations:
       required: true
   - type: textarea
     id: proposal
     attributes:
-      label: 提案
+      label: Proposed solution / 提案
+      description: Note any impact on safe defaults or compatibility. / 安全な既定値や互換性への影響があれば書いてください
     validations:
       required: true
   - type: textarea
     id: privacy
     attributes:
-      label: 位置情報・共有・外部取得への影響
+      label: Impact on location data, sharing, and external fetching / 位置情報・共有・外部取得への影響
