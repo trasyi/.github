@@ -1,9 +1,9 @@
 # Security policy
 
-[English](SECURITY.md) | [日本語](SECURITY.ja.md)
+[English](SECURITY.en.md) | [日本語](SECURITY.md)
 
-Because Trasyi handles personal location information, please send security reports not as public issues but via GitHub Private Vulnerability Reporting on the target repository.
+Trasyi は個人の位置情報を扱うため、セキュリティ報告は公開 Issue ではなく、対象リポジトリの GitHub Private Vulnerability Reporting から送ってください。
 
-Do not include real location history, tokens, passwords, share links, or personal hub URLs in reports. Describe reproduction conditions with values redacted.
+報告には、実在の位置履歴、トークン、パスワード、共有リンク、個人のハブ URL を含めないでください。再現条件は、値を伏せた形で説明してください。
 
-Only the latest `main` is supported.
+対象は最新の `main` のみです。
