@@ -1,10 +1,10 @@
 # trasyi/.github
 
-[English](README.md) | [日本語](README.ja.md)
+[日本語](README.md) | [English](README.en.md)
 
-The organization profile and shared community files for the T.R.A.S.Y.I organization.
+T.R.A.S.Y.I 組織のプロフィールと、共通のコミュニティファイルです。
 
-- Organization profile: [profile/README.md](profile/README.md) (Japanese: [profile/README.ja.md](profile/README.ja.md))
-- Contributing guide: [CONTRIBUTING.md](CONTRIBUTING.md)
-- Security policy: [SECURITY.md](SECURITY.md)
-- Main repository: [trasyi/trasyi](https://github.com/trasyi/trasyi)
+- 組織プロフィール: [profile/README.md](profile/README.md)（英語版: [profile/README.en.md](profile/README.en.md)）
+- 貢献ガイド: [CONTRIBUTING.ja.md](CONTRIBUTING.ja.md)
+- セキュリティポリシー: [SECURITY.ja.md](SECURITY.ja.md)
+- 本体: [trasyi/trasyi](https://github.com/trasyi/trasyi)
